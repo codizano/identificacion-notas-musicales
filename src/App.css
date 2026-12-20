@@ -6,9 +6,9 @@
 
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-  background: #f1f5f9;
+  background: #f7f3eb;
   min-height: 100vh;
-  color: #1e293b;
+  color: #3f3a34;
 }
 
 .app {
@@ -101,14 +101,17 @@ body {
 
 /* Card pentagrama */
 .card {
-  background: #ffffff;
+  background: #fffdf8;
   border-radius: 16px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #e8e0d2;
   padding: 1.25rem 1rem;
 }
 
 .staff-card {
   text-align: center;
+  background: #fbf5e9;
+  border-color: #e8dcc5;
+  box-shadow: 0 6px 20px rgba(95, 73, 40, 0.07);
 }
 
 .instruction {
